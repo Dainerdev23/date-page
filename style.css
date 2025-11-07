@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    bottom: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(120deg, rgb(88, 201, 57), red);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+
+
+
+}
+
+.Container {
+    background-color: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #423b3b;
+    display: flex;
+    max-width: 400px;
+    width: 90%;
+    align-items: flex-start;
+
+}
+
+.date {
+    display: flex;
+    gap: 10px;
+}
+
+.Container h1 {
+    font-size: 25px;
+}
+
+.Container p {
+    font-size: 20px;
+    margin-top: 4px;
+    font-weight: bold;
+}
